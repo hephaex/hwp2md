@@ -19,3 +19,6 @@ output/
 !samples/*.hwpx
 !tests/fixtures/real/*.hwp
 !tests/fixtures/real/*.hwpx
+
+# GJC runtime state (session dirs, plans, logs) — local only
+.gjc/
