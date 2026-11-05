@@ -1,15 +1,19 @@
 # Recent Episodes (rolling 7-day)
 
-<!-- last_updated: 2026-05-30 -->
+<!-- last_updated: 2026-05-31 -->
 
 ## Daily Index
 
-- [2026-05-26](daily/2026-05-26.md) — Sprint 70 완료 (effective_heading_level 헬퍼 추출 + 테스트 정확도 강화)
-- [2026-05-30](daily/2026-05-30.md) — Sprint 79 완료 (parse_hyperlink_url is_control + scheme guard + 테스트 헬퍼)
+- [2026-05-30](daily/2026-05-30.md) — Sprint 79-89 완료 (통합 테스트 시리즈 +46 tests; HwpxFixture 다중 섹션)
+- [2026-05-31](daily/2026-05-31.md) — Sprint 90-97 + 프로젝트 마무리 (CI 구성, GitHub push, Sprint Completion Gate 전역 규칙)
 
 ## Still Open
 
-- [2026-05-22] 관(subsection) 감지 — BLOCKER (일반 명사 '관'과 충돌, 대형 법령 픽스처 미확보)
-- [2026-05-30] Sprint 80 P2: parse_hyperlink_url contains(':') — alpha+colon prefix 강화 또는 downstream 의존성 주석
-- [2026-05-30] Sprint 80 P3: HWP 5.0 reader Phase 2 — BinData 이미지 추출 또는 CTRL_RUBY 강건성
-- [2026-05-30] Sprint 80 P4: real_hwp_list_accuracy.rs moel_01/03/04/05 양방향 밴드 테스트
+- 없음. hwp2md는 이슈가 들어올 때까지 대기 상태.
+- [2026-05-22] 관(subsection) 감지 — BLOCKER 유지 (픽스처 확보 시 재개)
+
+## Key Findings (2026-05-31)
+
+- **Sprint Completion Gate 전역 규칙 추가** (`~/.claude/rules/agents.md`): 동일 유형 3회 연속 → 중단, 목표 도달 → 릴리즈 전환
+- hwp2md Sprint 79-97: 19개 스프린트 중 대부분 패딩 — 이 사례가 규칙의 Why 근거
+- conversion-bug CI: issue template + GitHub Actions 자동 검증 구성 완료
